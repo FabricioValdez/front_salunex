@@ -106,11 +106,21 @@
 }
 
 .secondary-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
   background: #e5e7eb;
+  color: #374151;
+  font-weight: 500;
   border: none;
   padding: 10px 15px;
   border-radius: 8px;
   cursor: pointer;
+  white-space: nowrap;
+}
+
+.secondary-btn:hover {
+  background: #d1d5db;
 }
 
 /* CONTENT SPLIT */
